@@ -1,0 +1,4 @@
+*.pdf
+*.app
+.DS_Store
+AppIcon.iconset/
